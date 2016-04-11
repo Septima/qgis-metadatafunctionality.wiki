@@ -28,3 +28,4 @@ Udover det vurderes det at denne option er den som kræver færrest udviklingsti
 Der tilføjes metadata information samt indtastningsmulighed til info vinduet i DB Manager. 
 Denne løsning er tæt koblet til DB Manager og kræver højst sandsynligt større vedligeholdelse end de to andre løsningsforslag. Der kunne senere tilføjes information på skema- eller databaseniveau hvor metadata kunne sammenfattes og man kunne få hurtigt overblik over alle tabeller indenfor et skema eller en database. 
 
+Kommenter venligst i #14.
