@@ -9,7 +9,7 @@ De 3 mulige implementeringer er beskrevet i det følgende:
 Der laves et 'MetaMan'-Panel som lytter på Browser Panel så metadata vises når man vælger en tabel i Browser Panel. Der laves en opret/tilføj knap så metadata kan oprettes/tilføjes. 
 
 Denne mulighed er ligeledes forholdsvist vedligeholdelsesfri, da den bygger på standardkomponenter.
-Den kræver dog lidt flere timer at implementere en mulighed 2, da der skal skrives kode som kan lytte på events fra Browser Panel hvilket ikke er dokumenteret.
+Den kræver dog lidt flere timer at implementere end mulighed 2, da der skal skrives kode som kan lytte på events fra Browser Panel hvilket ikke er dokumenteret.
 
 ## Mulighed 2 - Dialog-baseret tilgang
 
