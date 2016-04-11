@@ -18,7 +18,7 @@ Ulemper: Ny funktionalitet der evt. implementeres i DB Manager vil ikke komme me
 
 ## 2 - Panel-baseret tilgang
 
-Der laves et 'MetaMan'-Panel som lytter på Browser Panel så metadata vises når man vælger en tabel i Browser Panel. Der laver en opret/tilføj knap så metadata kan oprettes/tilføjes. 
+Der laves et 'MetaMan'-Panel som lytter på Browser Panel så metadata vises når man vælger en tabel i Browser Panel. Der laves en opret/tilføj knap så metadata kan oprettes/tilføjes. 
 
 Denne mulighed er ligeledes forholdsvist vedligeholdelsesfri, da den bygger på standardkomponenter.
 Den kræver dog lidt flere timer, da der skal skrives kode som kan lytte på events fra Browser Panel hvilket ikke er dokumenteret.
