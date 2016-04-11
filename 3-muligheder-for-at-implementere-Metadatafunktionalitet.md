@@ -2,7 +2,7 @@
 
 Umiddelbart kan vi forestille os tre muligheder for at implementere Metadatafunktionalitet (måske kaldet MetaMan). De er forskellige i user experience, teknisk implementering og fremtidig vedligehold når nye versioner af QGIS frigives. 
 
-De 3 mulige implementeringer er beskrevet i det følgende
+De 3 mulige implementeringer er beskrevet i det følgende:
 
 ## Mulighed 1 - Dialog-baseret tilgang
 
