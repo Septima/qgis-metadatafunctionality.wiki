@@ -18,3 +18,4 @@ Denne mulighed er ligeledes forholdsvist vedligeholdelsesfri, da den bygger på 
 Den kræver dog lidt flere timer, da der skal skrives kode som kan lytte på events fra Browser Panel hvilket ikke er dokumenteret.
 
 ## 3 - Integration i DB Manager
+
