@@ -19,3 +19,6 @@ Den kræver dog lidt flere timer, da der skal skrives kode som kan lytte på eve
 
 ## 3 - Integration i DB Manager
 
+Der tilføjes metadata information samt indtastningsmulighed til info vinduet i DB Manager. 
+Denne løsning er tæt koblet til DB Manager og kræver højst sandsynligt større vedligeholdelse end de to andre løsningsforslag. Der kunne senere tilføjes information på skema- eller databaseniveau hvor metadata kunne sammenfattes og man kunne hav hurtig overblik over alle tabeller indenfor et skema eller en database. 
+
