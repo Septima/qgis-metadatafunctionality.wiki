@@ -7,7 +7,7 @@ Welcome to the qgis-metadatafunctionality wiki!
 3. Add a table to store metadata in a database (needs to follow the specified structure)
 4. Connect to table in database where metadata will be stored.
 
-**Purpose**
+**Purpose:**
 
 A tool to ease the handling of metadatainformation of new tables and existing tables without metadata. The plugin allows changing the metadata afterwards. 
 
