@@ -3,12 +3,14 @@ Welcome to the qgis-metadatafunctionality wiki!
 **Installation of metadatafunctionality-plugin:**
 
 The plugin is currently not available from QGIS official repository, hence the bit more complicated installation:
+
 1. Save the plugin in the QGIS-plugin folder, on windows-machines often in C:\Users\USERNAME\.qgis2\python\plugins
+
 2. Install the plugin with QGIS respository, search for metadatafunctionality
 
 The metadata-plugin is now added to the Plugins-'faneblad' and a button is added. The metadata plugin consists of two dialogue boxes - the dialogue box to enter the metadata information and a dialogue box to specificy the database where the table in which metadata is stored and the required connection information to the database.
 
-
+![](\\MIE-PC\Users\Mie\Desktop\metaman.png)
 
 **To get started - the first time:**
 
