@@ -4,15 +4,15 @@ A QGIS plugin to ease handling of metadatainformation for new and existing table
 
 **How does it work?**
 
-Adding metadata to a new file:
+_Adding metadata to a new file:_
 
 The dialogbox which allows entering metadatainformation is automatically launched when a new file is added to a database or created in a database with DB Manager. 
 
 
-Adding metadata to an existing file:
+_Adding metadata to an existing file:_
 Metadata information to existing tables can be added with the MetaMan-tool.
 
-Changing metadata of an existing file:
+_Changing metadata of an existing file:_
 
 **Installation of metadatafunctionality-plugin:**
 
