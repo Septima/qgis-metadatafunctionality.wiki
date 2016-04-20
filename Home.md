@@ -2,6 +2,7 @@
 
 A QGIS plugin to ease handling of metadatainformation for new and existing tables in Postgresdatabase. 
 
+
 **How does it work?**
 
 _Adding metadata to a new file:_
@@ -19,6 +20,7 @@ _Changing metadata of an existing file:_
 Metadata information to existing tables can be changed with the MetaMan-tool from either the Plugin-menu or with the MetaMan-botton. In the dialogue box, navigate to the file to which you want to edit metadatainformation and enter the new metadata-information.
 
 
+
 **Installation of metadatafunctionality-plugin:**
 
 The plugin is currently not available from QGIS official repository, hence the bit more complicated installation:
@@ -30,6 +32,7 @@ The plugin is currently not available from QGIS official repository, hence the b
 The metadata-plugin is now added to the Plugins-'faneblad' and a button is added. The metadata plugin consists of two dialogue boxes - the dialogue box to enter the metadata information and a dialogue box to specificy the database where the table in which metadata is stored and the required connection information to the database.
 
 [Picture would be good here]
+
 
 **To get started - the first time:**
 
