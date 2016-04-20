@@ -5,6 +5,7 @@ Welcome to the qgis-metadatafunctionality wiki!
 A QGIS plugin to ease handling of metadatainformation for new and existing tables. 
 
 **How does it work?**
+
 Adding metadata to a new file:
 
 The dialogbox which allows entering metadatainformation is automatically launched when a new file is added to a database or created in a database with DB Manager. 
