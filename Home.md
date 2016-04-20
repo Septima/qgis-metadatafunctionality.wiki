@@ -1,6 +1,6 @@
 **Purpose of the plugin:**
 
-A QGIS plugin to ease handling of metadatainformation for new and existing tables. 
+A QGIS plugin to ease handling of metadatainformation for new and existing tables in Postgresdatabase. 
 
 **How does it work?**
 
