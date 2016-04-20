@@ -10,6 +10,7 @@ The dialogbox which allows entering metadatainformation is automatically launche
 
 
 _Adding metadata to an existing file:_
+
 Metadata information to existing tables can be added with the MetaMan-tool.
 
 _Changing metadata of an existing file:_
