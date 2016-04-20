@@ -1,5 +1,3 @@
-Welcome to the qgis-metadatafunctionality wiki!
-
 **Purpose of the plugin:**
 
 A QGIS plugin to ease handling of metadatainformation for new and existing tables. 
