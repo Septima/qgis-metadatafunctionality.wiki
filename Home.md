@@ -11,7 +11,7 @@ The dialogbox to enter metadatainformation is automatically launched when a new 
 
 _Adding metadata to an existing file:_
 
-Metadata information to existing tables can be added with the MetaMan-tool from either the Plugin-menu or with the MetaMan-botton. In the dialogue box, navigate to the file to which you want to add metadatainformation and enter the metadata-information.
+Metadata information to existing tables can be added with the MetaMan-tool from either the Plugin-menu or with the MetaMan-button. In the dialogue box, navigate to the file to which you want to add metadatainformation and enter the metadata-information.
 
 
 _Changing metadata of an existing file:_
